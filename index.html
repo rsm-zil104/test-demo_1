@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户需求洞察与宣传数据赋能总结</title>
+    <style>
+        :root {
+            --primary-color: #1a5276;
+            --secondary-color: #2980b9;
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            --text-color: #2c3e50;
+            --header-bg: #1f3a58;
+            --row-alt-bg: #f8f9fa;
+            --accent-color: #e67e22;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: var(--bg-gradient);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .header-accent {
+            width: 10px;
+            height: 40px;
+            background: var(--primary-color);
+            margin-right: 15px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 26pt;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        th {
+            background-color: var(--header-bg);
+            color: white;
+            font-weight: bold;
+            padding: 15px 12px;
+            text-align: left;
+            font-size: 13pt;
+            border: 1px solid #ddd;
+        }
+
+        td {
+            padding: 15px 12px;
+            border: 1px solid #ddd;
+            vertical-align: top;
+            font-size: 10.5pt;
+            line-height: 1.6;
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--row-alt-bg);
+        }
+
+        tr:hover {
+            background-color: #f1f4f9;
+        }
+
+        th:nth-child(1), td:nth-child(1) { width: 14%; }
+        th:nth-child(2), td:nth-child(2) { width: 22%; }
+        th:nth-child(3), td:nth-child(3) { width: 28%; }
+        th:nth-child(4), td:nth-child(4) { width: 16%; }
+        th:nth-child(5), td:nth-child(5) { width: 20%; }
+
+        .user-type {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 12pt;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 9pt;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .tag-direct { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .tag-indirect { background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+        .tag-none { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+        .demand-highlight {
+            border-left: 3px solid var(--accent-color);
+            padding-left: 10px;
+            font-weight: 500;
+        }
+        
+        small {
+            color: #666;
+            font-size: 8.5pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-accent"></div>
+            <h1>用户需求洞察与宣传数据赋能总结</h1>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>用户类型</th>
+                    <th>使用场景</th>
+                    <th>宣传场景案例</th>
+                    <th>是否直接触达</th>
+                    <th>需求</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="user-type">BC</td>
+                    <td>快讯稿、KOL内容指引、管理层直播</td>
+                    <td>ES8销冠海报、快讯稿ES8交付系列：第6万台广州/7万台温州/8万台杭州/9万台合肥交付新闻通稿，结合当地特色“纯电大三排黄金时代”：海报、KOL内容指引</td>
+                    <td><span class="tag tag-direct">✓ 直接对接</span></td>
+                    <td class="demand-highlight">多：持续挖掘对本品宣传有利的口径；时效性要高</td>
+                </tr>
+                <tr>
+                    <td class="user-type">区域市场<br>(RMM)</td>
+                    <td>对接区域公司的市场部门，产出宣传物料：本地媒体宣传私域传播（e.g., 朋友圈海报）</td>
+                    <td>地区销量海报</td>
+                    <td><span class="tag tag-direct">✓ 直接对接</span><br><small>通过区域市场对接所有区域公司的市场部</small></td>
+                    <td class="demand-highlight">亮点更多，更好的赋能区域传播</td>
+                </tr>
+                <tr>
+                    <td class="user-type">区域公司当地区域市场总监</td>
+                    <td>本地媒体宣传私域传播、本地本品vs竞品市场表现分析</td>
+                    <td>-</td>
+                    <td><span class="tag tag-indirect">○ 间接对接</span><br><small>大部分通过UO/总部区域市场对接个别直接对接（武汉、合肥、深圳）</small></td>
+                    <td class="demand-highlight">取数便捷</td>
+                </tr>
+                <tr>
+                    <td class="user-type">Fellow</td>
+                    <td>朋友圈、用户群、1v1用户沟通</td>
+                    <td>-</td>
+                    <td><span class="tag tag-none">✕ 未对接</span></td>
+                    <td class="demand-highlight">千人千面，对销量转化有帮助</td>
+                </tr>
+                <tr>
+                    <td class="user-type">UO</td>
+                    <td>分地区本品vs竞品市场表现分析</td>
+                    <td>-</td>
+                    <td><span class="tag tag-direct">✓ 直接对接</span><br><small>通过UO对接所有区域公司</small></td>
+                    <td class="demand-highlight">传播需求不高，主要是支持区域分析</td>
+                </tr>
+                <tr>
+                    <td class="user-type">EC/IR/PR等</td>
+                    <td>发布会、直播、用户面对面季度财报业绩披露对外合作项目</td>
+                    <td>3.3 WL/LH元宵纯电大三排直播1月ES8广东销售亮点-力洪直播12月ES8浙江销量亮点-斌哥微博合肥市场质量奖申报工作（当地市占率）</td>
+                    <td><span class="tag tag-indirect">○ 间接对接</span><br><small>通过BC生成talking points提供给管理层IR/PR等部门直接对接</small></td>
+                    <td class="demand-highlight">找到对宣传本品最有利的口径，引导大众</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
